@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+2a7387024d52f1de14517ad04cb7832f shaders/triangle.frag.spv
+5b55e61b82b6147b744bd08ca7ce159b shaders/triangle.vert.spv

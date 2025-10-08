@@ -1,0 +1,7 @@
+# ninja log v6
+2	189	1759898522468951457	shaders/triangle.vert.spv	1967f2a94f977453
+2	189	1759898522468951457	/home/jeonseo9/Cube/build/shaders/triangle.vert.spv	1967f2a94f977453
+1	193	1759898522470951494	shaders/triangle.frag.spv	f73fad3de9928a3b
+1	193	1759898522470951494	/home/jeonseo9/Cube/build/shaders/triangle.frag.spv	f73fad3de9928a3b
+193	945	1759898522489951843	CMakeFiles/vulkan_triangle.dir/src/main.cpp.o	b0817ce608488041
+946	1036	1759898523244711339	vulkan_triangle	1c0fc31869d3774d
